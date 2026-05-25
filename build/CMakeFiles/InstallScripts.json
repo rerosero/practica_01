@@ -1,0 +1,11 @@
+{
+	"Configs" : 
+	[
+		"Debug"
+	],
+	"InstallScripts" : 
+	[
+		"C:/tools/prog-paralela/practica_01/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
